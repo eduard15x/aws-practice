@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Learning Hub</title>
+    <link rel="stylesheet" href="site-utils/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>AWS Learning Hub</h1>
+            <p class="subtitle">Essential AWS services and concepts explained</p>
+        </header>
+
+        <div class="controls">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search AWS services..."
+                class="search-input"
+            >
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="compute">Compute</button>
+                <button class="filter-btn" data-category="storage">Storage</button>
+                <button class="filter-btn" data-category="database">Database</button>
+                <button class="filter-btn" data-category="networking">Networking</button>
+            </div>
+        </div>
+
+        <div class="terms-container" id="termsContainer">
+        </div>
+    </div>
+
+    <script src="site-utils/script.js"></script>
+</body>
+</html>
